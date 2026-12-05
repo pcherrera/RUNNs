@@ -1,0 +1,27 @@
+# Experiment outputs, data, figures, and checkpoints
+results/
+**/results*/
+*.csv
+*.pkl
+*.png
+*.pdf
+*.eps
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+.python-version
+.pytest_cache/
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
+*.code-workspace
